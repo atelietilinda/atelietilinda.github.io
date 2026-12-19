@@ -3,6 +3,8 @@
 Site estático (HTML + CSS + JavaScript puro). Não tem build, não tem dependência,
 não precisa instalar nada. Para ver no computador, basta abrir o `index.html` no navegador.
 
+https://atelietilinda.github.io/
+
 ## Estrutura
 
 ```
